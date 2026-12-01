@@ -12,6 +12,14 @@
     <None Remove="output\**" />
   </ItemGroup>
 
+  <!-- SipvsVerifier (Cvičenie 5) je samostatná konzolová aplikácia – nesmie sa kompilovať do webovej aplikácie -->
+  <ItemGroup>
+    <Compile Remove="SipvsVerifier\**" />
+    <Content Remove="SipvsVerifier\**" />
+    <None Remove="SipvsVerifier\**" />
+    <EmbeddedResource Remove="SipvsVerifier\**" />
+  </ItemGroup>
+
   <ItemGroup>
     <PackageReference Include="System.Security.Cryptography.Pkcs" Version="8.0.2" />
     <PackageReference Include="System.Security.Cryptography.Xml" Version="8.0.5" />
